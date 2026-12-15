@@ -41,6 +41,6 @@ Tested a rental platform end to end, from contract creation to payment settlemen
 
 ## Certifications
 
-CompTIA Security+ · Network+ · Cloud+ · Server+
+CompTIA Security+ · Network+ · Cloud+ · Server+ — plus 3 stackable: CNIP · CCAP · CSCP
 
 Tuwaiq Academy — Software Development Bootcamp graduate

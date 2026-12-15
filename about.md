@@ -18,7 +18,7 @@ Most of my work has been on systems that real people use every day at work: a mu
 
 **Make slow things fast.** Most performance problems are not exotic. They are queries running inside a loop. I look there first — on one ERP screen that took a page from 783ms to 60ms across 1.85 million rows.
 
-**Take security seriously.** I found and closed a privilege-escalation flaw in a tenant permission model before it reached production, and align the systems I build with NCA ECC controls. Four CompTIA certifications — Security+, Network+, Cloud+, Server+ — sit behind the infrastructure side of that.
+**Take security seriously.** I found and closed a privilege-escalation flaw in a tenant permission model before it reached production, and align the systems I build with NCA ECC controls. Four CompTIA certifications — Security+, Network+, Cloud+, Server+ — plus three stackable ones sit behind the infrastructure side of that.
 
 **Run the infrastructure.** Docker, Nginx, Caddy, Linux, GitHub Actions. I also run a self-hosted Raspberry Pi 5 stack at home — reverse proxy, DNS filtering, monitoring, automated backups with restore verification — which is where a lot of what I know about operations actually came from.
 
