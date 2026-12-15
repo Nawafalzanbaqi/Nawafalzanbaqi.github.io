@@ -51,7 +51,7 @@ An Arabic-first CRM for freelance web designers. Most Arabic software is English
 A bilingual (Arabic/English) medical platform, built as a portfolio demonstration of a content-driven clinical site.
 
 **Stack:** Next.js · Sanity · Tailwind CSS · TypeScript
-[Code](https://github.com/Nawafalzanbaqi/medicare-plus-demo)
+[Live](https://medicare.nawaf-alzanbaqi.dev) · [Code](https://github.com/Nawafalzanbaqi/medicare-plus-demo)
 
 ---
 

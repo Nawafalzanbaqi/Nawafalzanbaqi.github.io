@@ -39,4 +39,4 @@ Technical responsibility across the group's subsidiaries.
 
 ## Elsewhere
 
-[GitHub](https://github.com/Nawafalzanbaqi) · [LinkedIn](https://www.linkedin.com/in/nawaf-alzanbaqi) · [alzanbaqinawaf@gmail.com](mailto:alzanbaqinawaf@gmail.com)
+[Portfolio](https://nawaf-alzanbaqi.dev) · [GitHub](https://github.com/Nawafalzanbaqi) · [LinkedIn](https://www.linkedin.com/in/nawaf-alzanbaqi) · [alzanbaqinawaf@gmail.com](mailto:alzanbaqinawaf@gmail.com)

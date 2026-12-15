@@ -8,7 +8,7 @@ I build secure, production-ready platforms and multi-tenant SaaS for Saudi busin
 
 Based in Jeddah, Saudi Arabia.
 
-[GitHub](https://github.com/Nawafalzanbaqi) · [LinkedIn](https://www.linkedin.com/in/nawaf-alzanbaqi) · [alzanbaqinawaf@gmail.com](mailto:alzanbaqinawaf@gmail.com)
+[Portfolio](https://nawaf-alzanbaqi.dev) · [GitHub](https://github.com/Nawafalzanbaqi) · [LinkedIn](https://www.linkedin.com/in/nawaf-alzanbaqi) · [alzanbaqinawaf@gmail.com](mailto:alzanbaqinawaf@gmail.com)
 
 ---
 
