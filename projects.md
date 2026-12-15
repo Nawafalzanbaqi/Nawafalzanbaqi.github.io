@@ -4,60 +4,69 @@ title: "Projects"
 permalink: /projects/
 ---
 
-# 🧩 Projects
+# Projects
 
-Here are some of the projects that represent my hands-on practice and growth.
-
----
-
-## 🚤 Bahrni – Maritime Booking Platform
-
-<div style="background:#f8f8f8; border-radius:10px; padding:14px 16px; box-shadow:0 2px 6px rgba(0,0,0,0.04); margin-bottom:14px;">
-
-A booking platform inspired by ride-hailing apps, but built for **boat trips and sea journeys**.
-
-- Multi-role UX for captains, admins, and customers  
-- Booking flows for vessels, locations, and trip types (fishing / leisure)  
-- Secure payment gateway integration and reservation tracking  
-
-</div>
+Open-source work, all of it running code rather than slideware. Every repository below is public.
 
 ---
 
-## 🎁 Digital Gift Card Website
+## Software Factory
 
-<div style="background:#f8f8f8; border-radius:10px; padding:14px 16px; box-shadow:0 2px 6px rgba(0,0,0,0.04); margin-bottom:14px;">
+A configuration-driven boilerplate built to be cloned and extended into many client site verticals — e-commerce, restaurant, corporate, booking and more — from one shared foundation. The generic ordering pipeline lives in a shared core module; each vertical adds only what makes it different.
 
-A simple web experience for sending and managing digital gift cards.
-
-- Clean, minimal user flow  
-- Focus on clarity and ease of use  
-
-</div>
+**Stack:** .NET 9 · Next.js · TypeScript · Docker
+[Code](https://github.com/Nawafalzanbaqi/software-factory)
 
 ---
 
-## 🧪 Git Workflow Labs
+## DevForge
 
-<div style="background:#f8f8f8; border-radius:10px; padding:14px 16px; box-shadow:0 2px 6px rgba(0,0,0,0.04);">
+A self-hosted internal developer platform that takes a database schema and drives it through generation, build, QA and deployment towards a running application. The control plane is a .NET 9 solution split across API, Application, Domain and Infrastructure layers with background workers for each stage.
 
-These repositories are focused on practicing **real-world Git workflows**:
-
-- **git-commands-practice** – everyday Git commands and scenarios  
-  https://github.com/Nawafalzanbaqi/git-commands-practice  
-
-- **git-branches-lab** – branches, merges, and conflict resolution  
-  https://github.com/Nawafalzanbaqi/git-branches-lab  
-
-- **git-project-simulation** – simulated team workflow with clean commit history  
-  https://github.com/Nawafalzanbaqi/git-project-simulation  
-
-</div>
+**Stack:** .NET 9 · Clean Architecture · CQRS · Next.js 15 · Docker
+[Code](https://github.com/Nawafalzanbaqi/devforge)
 
 ---
 
-## 🔗 GitHub Profile
+## pi-system
 
-For more repositories and ongoing work:
+A self-hosted platform toolkit for a Raspberry Pi 5: reverse proxy, authentication, monitoring, backups with restore verification, analytics, and a scaffolding factory that generates client projects from templates with one script.
 
-👉 **GitHub:** https://github.com/Nawafalzanbaqi
+**Stack:** Node · Next.js 15 · Caddy · Docker · Shell
+[Code](https://github.com/Nawafalzanbaqi/pi-system)
+
+---
+
+## Taif CRM
+
+An Arabic-first CRM for freelance web designers. Most Arabic software is English software flipped right to left; here the data model itself is Arabic and the interface is RTL from the first line. It scores leads by opportunity size and fit, generates a report of the real problems on a prospect's current site, and generates a demo site to send with the first message.
+
+**Stack:** FastAPI · SQLModel · Python
+[Code](https://github.com/Nawafalzanbaqi/taif-crm)
+
+---
+
+## MediCare Plus
+
+A bilingual (Arabic/English) medical platform, built as a portfolio demonstration of a content-driven clinical site.
+
+**Stack:** Next.js · Sanity · Tailwind CSS · TypeScript
+[Code](https://github.com/Nawafalzanbaqi/medicare-plus-demo)
+
+---
+
+## Learning Management System
+
+A learning management system covering courses, enrolment and progress tracking.
+
+**Stack:** NestJS · React · SQL Server
+[Code](https://github.com/Nawafalzanbaqi/lms-nestjs)
+
+---
+
+## Bahrni
+
+A maritime booking platform for boat trips and sea journeys, built as the capstone project at Tuwaiq Academy. Multi-role flows for captains, administrators and customers, covering vessels, locations and trip types, with payment and reservation tracking.
+
+**Stack:** ASP.NET Core MVC · Entity Framework Core 8 · SQL Server
+Private repository — walkthrough available on request.

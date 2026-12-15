@@ -1,64 +1,42 @@
 ---
 layout: default
-title: "About & Skills"
+title: "About"
 permalink: /about/
 ---
 
-# 👤 About Me
+# About
 
-I’m **Nawaf Alzanbaqi**, a Full-Stack Developer in training based in Riyadh,  
-with a BSc in **Information Systems** and hands-on experience at **Tuwaiq Bootcamp**.
+I'm Nawaf Alzanbaqi, a full stack developer in Jeddah, Saudi Arabia. I build web platforms end to end — the frontend, the API behind it, the database under that, and the servers it all runs on.
 
-I focus on:
-
-- Building full-stack web applications using **React, JavaScript, Node.js, and Python**  
-- Designing **simple, clear UI/UX** that helps users get things done  
-- Writing **maintainable, structured code** and keeping repositories clean  
-- Using **Git & GitHub** with proper branches, pull requests, and reviews  
-- Applying **data analysis** (Python/SQL) to understand and improve products  
-
-My goal is to become a developer who can **ship real features**, communicate clearly,  
-and add value to teams from day one.
+Most of my work has been on systems that real people use every day at work: a multi-tenant ERP, client platforms in solar energy, e-commerce and healthcare, and the HR systems a holding group runs its payroll on. That shapes how I work. Shipping is the easy half; the hard half is what happens on the thousandth row, the second tenant, and the morning after launch.
 
 ---
 
-## 🧠 Skills
+## What I do
 
-<div style="display:flex; flex-wrap:wrap; gap:16px; margin-top:12px;">
+**Build production systems.** C# and ASP.NET Core 8 on the backend, Next.js and TypeScript on the front, SQL Server or PostgreSQL underneath. Clean Architecture and CQRS where the complexity earns them, and something simpler where it doesn't.
 
-  <div style="flex:1 1 230px; min-width:230px; background:#f9f9f9; border-radius:10px; padding:14px;">
-    <strong>Full-Stack Development</strong>
-    <ul style="margin:8px 0; padding-left:20px; font-size:0.93rem;">
-      <li>JavaScript</li>
-      <li>Python</li>
-      <li>CSS</li>
-    </ul>
-  </div>
+**Make slow things fast.** Most performance problems are not exotic. They are queries running inside a loop. I look there first — on one ERP screen that took a page from 783ms to 60ms across 1.85 million rows.
 
-  <div style="flex:1 1 230px; min-width:230px; background:#f9f9f9; border-radius:10px; padding:14px;">
-    <strong>Data & Analysis</strong>
-    <ul style="margin:8px 0; padding-left:20px; font-size:0.93rem;">
-      <li>SQL</li>
-      <li>Data cleaning</li>
-      <li>Turning data into insights</li>
-    </ul>
-  </div>
+**Take security seriously.** I found and closed a privilege-escalation flaw in a tenant permission model before it reached production, and align the systems I build with NCA ECC controls. Four CompTIA certifications — Security+, Network+, Cloud+, Server+ — sit behind the infrastructure side of that.
 
-  <div style="flex:1 1 230px; min-width:230px; background:#f9f9f9; border-radius:10px; padding:14px;">
-    <strong>UI/UX & Design</strong>
-    <ul style="margin:8px 0; padding-left:20px; font-size:0.93rem;">
-      <li>User flows</li>
-      <li>Wireframes & prototypes</li>
-    </ul>
-  </div>
+**Run the infrastructure.** Docker, Nginx, Caddy, Linux, GitHub Actions. I also run a self-hosted Raspberry Pi 5 stack at home — reverse proxy, DNS filtering, monitoring, automated backups with restore verification — which is where a lot of what I know about operations actually came from.
 
-  <div style="flex:1 1 230px; min-width:230px; background:#f9f9f9; border-radius:10px; padding:14px;">
-    <strong>Tools & Practices</strong>
-    <ul style="margin:8px 0; padding-left:20px; font-size:0.93rem;">
-      <li>Git & GitHub</li>
-      <li>Agile</li>
-      <li>Problem solving & communication</li>
-    </ul>
-  </div>
+---
 
-</div>
+## Background
+
+**Software Developer & Team Lead**, Bold Brand — Mar 2026 to Nov 2026
+Led a team of eight while writing production code daily.
+
+**IT Engineer**, MotorLube — Nov 2026 to present
+Technical responsibility across the group's subsidiaries.
+
+**Software Development Bootcamp**, Tuwaiq Academy — Sep 2025 to Jan 2026
+340 hours. Built web applications and REST APIs on .NET and designed SQL Server schemas.
+
+---
+
+## Elsewhere
+
+[GitHub](https://github.com/Nawafalzanbaqi) · [LinkedIn](https://www.linkedin.com/in/nawaf-alzanbaqi) · [alzanbaqinawaf@gmail.com](mailto:alzanbaqinawaf@gmail.com)
